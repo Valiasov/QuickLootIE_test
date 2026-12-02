@@ -155,10 +155,10 @@ namespace QuickLoot
 			return false;
 		}
 
-		if (RE::MenuControls::GetSingleton()->InBeastForm()) {
-			logger::debug("LootMenu disabled because player is in beast form");
-			return false;
-		}
+		//if (RE::MenuControls::GetSingleton()->InBeastForm()) {
+		//	logger::debug("LootMenu disabled because player is in beast form");
+		//	return false;
+		//}
 
 		if (cameraState && !IsValidCameraState(cameraState->id)) {
 			logger::debug("LootMenu disabled because of camera state ({})", cameraState ? static_cast<int>(cameraState->id) : -1);
